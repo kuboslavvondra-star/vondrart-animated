@@ -10,7 +10,10 @@ const collaborations = [
     height: 946 },
   { name: "Mascotte", scope: "Foto služby", variant: "mascotte", logo: "/images/collab-mascotte.svg",
     width: 1400,
-    height: 200 }
+    height: 200 },
+  { name: "Growfest", scope: "Grafické služby", variant: "growfest", logo: "/images/collab-growfest.svg",
+    width: 1417,
+    height: 487 }
 ];
 
 export function Collaborations() {

@@ -10,18 +10,18 @@ export type Project = {
   year: string;
   category: string;
   description: string;
-  intro: string[];
+  intro?: string[];
   services: string[];
   logo: string;
-  hero: string;
+  hero?: string;
   cardImage: string;
   palette: string[];
-  gallery: Array<{
+  gallery?: Array<{
     src: string;
     alt: string;
     caption: string;
   }>;
-  result: string;
+  result?: string;
 };
 
 export const projects: Project[] = [
@@ -196,57 +196,6 @@ export const projects: Project[] = [
       "Právní identita, která je seriózní, současná a okamžitě rozpoznatelná bez starých oborových symbolů."
   },
   {
-    id: "dvorek",
-    overlayId: "dvorek-vondrart-overlay",
-    name: "Dvorek",
-    displayName: "Dvorek",
-    year: "2026",
-    category: "Branding · Illustration",
-    description: "lokální café & bistro brand",
-    intro: [
-      "Dvorek je lokální café & bistro značka postavená na jednoduchosti, výrazné barvě a lidském vizuálním jazyku.",
-      "Systém funguje od loga přes menu až po drobné ilustrace. Výsledkem je značka, která působí přístupně a zůstává snadno zapamatovatelná."
-    ],
-    services: ["Brand Identity", "Illustration", "Social Media"],
-    logo: "/images/dvorek-logo.png",
-    logoWidth: 1496,
-    logoHeight: 421,
-    hero: "/images/dvorek-brand.webp",
-    cardImage: "/images/dvorek-card.webp",
-    cardImageWidth: 960,
-    cardImageHeight: 720,
-    palette: ["#d2360f", "#fff4df", "#1d1d1b"],
-    gallery: [
-      {
-        src: "/images/dvorek-kettle.png",
-        alt: "Dvorek kettle illustration",
-        caption: "Ilustrační systém"
-      },
-      {
-        src: "/images/dvorek-character.png",
-        alt: "Dvorek character with mug",
-        caption: "Postava s hrnkem"
-      },
-      {
-        src: "/images/dvorek-latte.png",
-        alt: "Dvorek latte illustration",
-        caption: "Latte"
-      },
-      {
-        src: "/images/dvorek-loyalty-card.webp",
-        alt: "Dvorek loyalty card",
-        caption: "Věrnostní karta"
-      },
-      {
-        src: "/images/dvorek-cup-pattern.png",
-        alt: "Dvorek cup pattern",
-        caption: "Pattern"
-      }
-    ],
-    result:
-      "Hravá a výrazná identita pro lokální podnik bez sterilního minimalismu, s vlastním rukopisem."
-  },
-  {
     id: "houby-space",
     overlayId: "houby-vondrart-overlay",
     name: "houby.space",
@@ -303,6 +252,125 @@ export const projects: Project[] = [
       "Výrazný lifestyle svět propojující produkt, merch a komunikaci do jedné psychedelické značkové zkušenosti."
   },
   {
+    id: "tarlieva",
+    overlayId: "tarlieva-overlay",
+    name: "Tarlieva",
+    displayName: "Tarlieva",
+    year: "2026",
+    category: "Branding · Print · Social Media",
+    description: "ručně šité oblečení",
+    services: ["Brand Identity", "Logo System", "Print", "Social Media"],
+    logo: "/images/tarlieva-logo.webp",
+    logoWidth: 2000,
+    logoHeight: 461,
+    cardImage: "/images/tarlieva-card.webp",
+    cardImageWidth: 1400,
+    cardImageHeight: 933,
+    palette: ["#4D124C", "#EBD6FF", "#DBC2ED"]
+  },
+  {
+    id: "trdlito",
+    overlayId: "trdlito-overlay",
+    name: "Trdlíto",
+    displayName: "Trdlíto",
+    year: "2026",
+    category: "Branding · Packaging",
+    description: "trdelník a káva",
+    services: ["Brand Identity", "Logo System", "Packaging", "Brand Applications"],
+    logo: "/images/trdlito-logo.svg",
+    logoWidth: 255,
+    logoHeight: 83,
+    cardImage: "/images/trdlito-card.webp",
+    cardImageWidth: 1400,
+    cardImageHeight: 1050,
+    palette: ["#5C2E0F", "#F7EFE0", "#C9432E"]
+  },
+  {
+    id: "dvorek",
+    overlayId: "dvorek-vondrart-overlay",
+    name: "Dvorek",
+    displayName: "Dvorek",
+    year: "2026",
+    category: "Branding · Illustration",
+    description: "lokální café & bistro brand",
+    intro: [
+      "Dvorek je lokální café & bistro značka postavená na jednoduchosti, výrazné barvě a lidském vizuálním jazyku.",
+      "Systém funguje od loga přes menu až po drobné ilustrace. Výsledkem je značka, která působí přístupně a zůstává snadno zapamatovatelná."
+    ],
+    services: ["Brand Identity", "Illustration", "Social Media"],
+    logo: "/images/dvorek-logo.png",
+    logoWidth: 1496,
+    logoHeight: 421,
+    hero: "/images/dvorek-brand.webp",
+    cardImage: "/images/dvorek-card.webp",
+    cardImageWidth: 960,
+    cardImageHeight: 720,
+    palette: ["#d2360f", "#fff4df", "#1d1d1b"],
+    gallery: [
+      {
+        src: "/images/dvorek-kettle.png",
+        alt: "Dvorek kettle illustration",
+        caption: "Ilustrační systém"
+      },
+      {
+        src: "/images/dvorek-character.png",
+        alt: "Dvorek character with mug",
+        caption: "Postava s hrnkem"
+      },
+      {
+        src: "/images/dvorek-latte.png",
+        alt: "Dvorek latte illustration",
+        caption: "Latte"
+      },
+      {
+        src: "/images/dvorek-loyalty-card.webp",
+        alt: "Dvorek loyalty card",
+        caption: "Věrnostní karta"
+      },
+      {
+        src: "/images/dvorek-cup-pattern.png",
+        alt: "Dvorek cup pattern",
+        caption: "Pattern"
+      }
+    ],
+    result:
+      "Hravá a výrazná identita pro lokální podnik bez sterilního minimalismu, s vlastním rukopisem."
+  },
+  {
+    id: "vystaveno",
+    overlayId: "vystaveno-overlay",
+    name: "Vystaveno",
+    displayName: "Vystaveno",
+    year: "2026",
+    category: "Branding · UX vizuál",
+    description: "systém pro firmy",
+    services: ["Brand Identity", "Logo", "App Icon", "UX Visual"],
+    logo: "/images/vystaveno-logo.svg",
+    logoWidth: 1890,
+    logoHeight: 1343,
+    cardImage: "/images/vystaveno-card.webp",
+    cardImageWidth: 1400,
+    cardImageHeight: 1050,
+    palette: ["#170A28", "#F4EEF7", "#FF2E9A"]
+  },
+  {
+    id: "montash",
+    overlayId: "montash-overlay",
+    name: "Montash",
+    displayName: "Montash",
+    year: "2026",
+    category: "Branding · Brand Applications",
+    description: "montáže ocelových konstrukcí",
+    services: ["Brand Identity", "Logo System", "Color System", "Brand Applications"],
+    logo: "/images/montash-logo.svg",
+    logoWidth: 1618,
+    logoHeight: 810,
+    cardImage: "/images/montash-card.webp",
+    cardImageWidth: 1400,
+    cardImageHeight: 1050,
+    palette: ["#182129", "#F6F9FC", "#01A5A9"]
+  },
+  {
     id: "cafe-olbracht",
     overlayId: "olbracht-vondrart-overlay",
     name: "Café Olbracht",
@@ -347,47 +415,6 @@ export const projects: Project[] = [
     ],
     result:
       "Lokální kavárna s vlastním rytmem a identitou připravenou pro výlohu, kelímky, provoz i sociální sítě."
-  },
-  {
-    id: "cotyploty",
-    overlayId: "cotyploty-vondrart-overlay",
-    name: "Co ty ploty",
-    displayName: "Co ty ploty",
-    year: "2025",
-    category: "Branding · Campaigns",
-    description: "montáž plotů",
-    intro: [
-      "Co ty ploty potřebovaly rychle a jasně vstoupit do online prostoru. Identita proto stojí na kontrastu, jednoduchém logu a okamžitě čitelné službě.",
-      "Komunikace má být pochopitelná během pár vteřin: zaměření, montáž a plot na klíč bez zbytečných komplikací."
-    ],
-    services: ["Brand Identity", "Logo System", "Color System", "Campaigns"],
-    logo: "/images/co-ty-ploty-logo.png",
-    logoWidth: 836,
-    logoHeight: 458,
-    hero: "/images/co-ty-ploty-banner.webp",
-    cardImage: "/images/co-ty-ploty-symbol-logo.png",
-    cardImageWidth: 836,
-    cardImageHeight: 458,
-    palette: ["#f0ede4", "#004643"],
-    gallery: [
-      {
-        src: "/images/co-ty-ploty-horizontal-logo.png",
-        alt: "Co ty ploty horizontal logo",
-        caption: "Horizontální logo"
-      },
-      {
-        src: "/images/co-ty-ploty-symbol.png",
-        alt: "Co ty ploty symbol",
-        caption: "Symbol"
-      },
-      {
-        src: "/images/co-ty-ploty-banner.webp",
-        alt: "Co ty ploty advertising banner",
-        caption: "Reklamní banner"
-      }
-    ],
-    result:
-      "Jednoduchá výkonnostní identita pro službu, která má být jasná hned na první pohled."
   }
 ];
 

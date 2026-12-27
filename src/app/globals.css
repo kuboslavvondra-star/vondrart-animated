@@ -414,13 +414,11 @@ img {
   transition: opacity 220ms ease, transform 220ms ease;
 }
 
-.project-bonghemia .project-card-image,
-.project-cotyploty .project-card-image {
+.project-bonghemia .project-card-image {
   opacity: 0;
 }
 
-.project-bonghemia .project-logo,
-.project-cotyploty .project-logo {
+.project-bonghemia .project-logo {
   opacity: 0.88;
   filter: brightness(0) invert(1);
 }
@@ -604,8 +602,7 @@ img {
 }
 
 .case-bonghemia .case-logo,
-.case-syndikat-legal .case-logo,
-.case-cotyploty .case-logo {
+.case-syndikat-legal .case-logo {
   filter: brightness(0) invert(1);
 }
 
@@ -1316,6 +1313,22 @@ img {
   font-size: 0.76rem;
   line-height: 1.65;
   letter-spacing: 0.01em;
+}
+
+.site-footer .footer-credit {
+  margin-top: 8px;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.site-footer .footer-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer .footer-credit a:hover {
+  color: rgba(244, 241, 235, 0.85);
 }
 
 @keyframes ticker {

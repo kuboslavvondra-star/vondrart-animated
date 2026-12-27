@@ -3,9 +3,7 @@
   const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const cursor = document.querySelector(".cursor");
   if (!cursor || coarse) return;
-  const media = cursor.querySelector(".cursor-media");
-  // prvky, nad kterými kurzor reaguje (klikatelné + ty s vlastním kurzor-obsahem)
-  const HOVER_SEL = "a, button, [data-cursor-label], [data-cursor-image], [data-cursor-blur]";
+  // Kurzor je pořád stejná malá tečka. Bez změn při najetí a bez koule po kliknutí.
 
   let frame = 0;
   let currentX = window.innerWidth / 2;
@@ -54,43 +52,6 @@
     },
     { passive: true }
   );
-
-  document.addEventListener("pointerover", (event) => {
-    const target = event.target && event.target.closest ? event.target.closest(HOVER_SEL) : null;
-    if (!target) return;
-    cursor.classList.add("is-active");
-    // kontextový obsah kurzoru:
-    //  • data-cursor-blur → měkký „blur" disk (projekty; ŽÁDNÉ logo)
-    //  • data-cursor-image → brand logo (ponecháno pro případné jiné prvky)
-    const img = target.getAttribute("data-cursor-image");
-    if (target.hasAttribute("data-cursor-blur")) {
-      cursor.classList.add("has-blur");
-      cursor.classList.remove("has-media");
-    } else if (img && media) {
-      if (media.getAttribute("src") !== img) media.setAttribute("src", img);
-      cursor.classList.add("has-media");
-      cursor.classList.remove("has-blur");
-    } else {
-      cursor.classList.remove("has-media");
-      cursor.classList.remove("has-blur");
-    }
-  }, { passive: true });
-
-  document.addEventListener("pointerout", (event) => {
-    const target = event.target && event.target.closest ? event.target.closest(HOVER_SEL) : null;
-    const next = event.relatedTarget;
-    if (target && next && next.closest && next.closest(HOVER_SEL) === target) return;
-    cursor.classList.remove("is-active");
-    cursor.classList.remove("has-media");
-    cursor.classList.remove("has-blur");
-  }, { passive: true });
-
-  // stisk myši → z kurzoru se stane barevná koule (uvolnění/odchod ji vrátí)
-  window.addEventListener("pointerdown", () => cursor.classList.add("is-ball"), { passive: true });
-  const dropBall = () => cursor.classList.remove("is-ball");
-  window.addEventListener("pointerup", dropBall, { passive: true });
-  window.addEventListener("pointercancel", dropBall, { passive: true });
-  window.addEventListener("blur", dropBall);
 
   document.addEventListener("visibilitychange", () => {
     if (document.hidden && frame) {

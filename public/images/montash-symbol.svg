@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Vrstva_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="535 128 800 432">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .st1 {
+        fill: url(#linear-gradient2);
+      }
+
+      .st2 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st3 {
+        fill: #182129;
+      }
+
+      .st4 {
+        fill: url(#Nepojmenovaný_přechod_157);
+      }
+
+      .st5 {
+        fill: url(#Nepojmenovaný_přechod_170);
+      }
+
+      .st6 {
+        fill: url(#Nepojmenovaný_přechod_844);
+      }
+
+      .st7 {
+        fill: url(#Nepojmenovaný_přechod_849);
+      }
+
+      .st8 {
+        fill: url(#Nepojmenovaný_přechod_848);
+      }
+
+      .st9 {
+        fill: url(#Nepojmenovaný_přechod_843);
+      }
+
+      .st10 {
+        fill: url(#Nepojmenovaný_přechod_845);
+      }
+
+      .st11 {
+        fill: url(#Nepojmenovaný_přechod_846);
+      }
+
+      .st12 {
+        fill: url(#Nepojmenovaný_přechod_847);
+      }
+
+      .st13 {
+        fill: url(#Nepojmenovaný_přechod_842);
+      }
+
+      .st14 {
+        fill: url(#Nepojmenovaný_přechod_841);
+      }
+
+      .st15 {
+        fill: url(#linear-gradient);
+      }
+
+      .st16 {
+        fill: #182029;
+      }
+
+      .st17 {
+        fill: url(#Nepojmenovaný_přechod_84);
+      }
+
+      .st18 {
+        fill: url(#Nepojmenovaný_přechod_53);
+      }
+
+      .st19 {
+        fill: #c9cfd8;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="617.43" y1="547.96" x2="617.43" y2="145.66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182129"/>
+      <stop offset="1" stop-color="#425062"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="685.11" y1="297.54" x2="930.69" y2="297.54" xlink:href="#linear-gradient"/>
+    <linearGradient id="Nepojmenovaný_přechod_157" data-name="Nepojmenovaný přechod 157" x1="1249.83" y1="146.4" x2="1249.83" y2="548.7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#09a5a9"/>
+      <stop offset=".15" stop-color="#099fa4"/>
+      <stop offset=".33" stop-color="#0b9195"/>
+      <stop offset=".53" stop-color="#0d797e"/>
+      <stop offset=".74" stop-color="#11575d"/>
+      <stop offset=".95" stop-color="#162c33"/>
+      <stop offset="1" stop-color="#182129"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient2" x1="936.57" y1="297.54" x2="1182.15" y2="297.54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#09a5a9"/>
+      <stop offset="1" stop-color="#182129"/>
+    </linearGradient>
+    <linearGradient id="Nepojmenovaný_přechod_53" data-name="Nepojmenovaný přechod 53" x1="936.57" y1="400.72" x2="1182.15" y2="400.72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#09a5a9"/>
+      <stop offset=".19" stop-color="#09a1a5"/>
+      <stop offset=".36" stop-color="#0a969a"/>
+      <stop offset=".53" stop-color="#0c8388"/>
+      <stop offset=".69" stop-color="#0f696f"/>
+      <stop offset=".85" stop-color="#13484f"/>
+      <stop offset="1" stop-color="#182129"/>
+    </linearGradient>
+    <linearGradient id="Nepojmenovaný_přechod_170" data-name="Nepojmenovaný přechod 170" x1="1067.34" y1="549.03" x2="1067.34" y2="402.48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182129"/>
+      <stop offset=".23" stop-color="#2a3541"/>
+      <stop offset=".46" stop-color="#374453"/>
+      <stop offset=".71" stop-color="#3f4d5e"/>
+      <stop offset="1" stop-color="#425062"/>
+    </linearGradient>
+    <filter id="drop-shadow-1" x="572.26" y="193.71" width="722.96" height="344.19" filterUnits="userSpaceOnUse">
+      <feOffset dx="1.13" dy="1.42"/>
+      <feGaussianBlur result="blur" stdDeviation="0"/>
+      <feFlood flood-color="#010101" flood-opacity=".75"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="Nepojmenovaný_přechod_84" data-name="Nepojmenovaný přechod 84" x1="586.19" y1="535.25" x2="576.9" y2="519.17" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182129"/>
+      <stop offset=".03" stop-color="#242d35"/>
+      <stop offset=".14" stop-color="#505860"/>
+      <stop offset=".26" stop-color="#757c85"/>
+      <stop offset=".39" stop-color="#939aa3"/>
+      <stop offset=".52" stop-color="#abb1ba"/>
+      <stop offset=".65" stop-color="#bcc2cb"/>
+      <stop offset=".81" stop-color="#c5cbd4"/>
+      <stop offset="1" stop-color="#c9cfd8"/>
+    </linearGradient>
+    <linearGradient id="Nepojmenovaný_přechod_841" data-name="Nepojmenovaný přechod 84" x1="656.14" y1="211.04" x2="646.86" y2="194.96" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_842" data-name="Nepojmenovaný přechod 84" x1="586.19" y1="246.46" x2="576.9" y2="230.38" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_843" data-name="Nepojmenovaný přechod 84" x1="653.93" x2="644.64" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_844" data-name="Nepojmenovaný přechod 84" x1="901.46" y1="485.43" x2="892.18" y2="469.35" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_845" data-name="Nepojmenovaný přechod 84" x1="969.2" y1="485.43" x2="959.92" y2="469.35" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_846" data-name="Nepojmenovaný přechod 84" x1="1219.49" y1="211.04" x2="1210.21" y2="194.96" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_847" data-name="Nepojmenovaný přechod 84" x1="1289.45" y1="246.46" x2="1280.16" y2="230.38" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_848" data-name="Nepojmenovaný přechod 84" x1="1220.27" y1="535.25" x2="1210.99" y2="519.17" xlink:href="#Nepojmenovaný_přechod_84"/>
+    <linearGradient id="Nepojmenovaný_přechod_849" data-name="Nepojmenovaný přechod 84" x1="1288.01" x2="1278.73" y2="519.17" xlink:href="#Nepojmenovaný_přechod_84"/>
+  </defs>
+  
+  <g>
+    <polygon class="st15" points="555.65 226.26 679.22 145.66 679.22 547.96 555.65 547.96 555.65 226.26"/>
+    <polygon class="st2" points="930.69 446.84 685.11 263.06 685.11 148.25 930.69 331.84 930.69 446.84"/>
+    <polygon class="st3" points="930.69 530.9 685.11 347.32 685.11 270.49 930.69 454.31 930.69 530.9"/>
+    <polygon class="st4" points="1311.62 226.99 1188.04 146.4 1188.04 548.7 1311.62 548.7 1311.62 226.99"/>
+    <polygon class="st1" points="936.57 446.84 1182.15 263.06 1182.15 148.25 936.57 331.84 936.57 446.84"/>
+    <polygon class="st18" points="936.57 530.92 1182.15 347.34 1182.15 270.51 936.57 454.34 936.57 530.92"/>
+    <polyline class="st5" points="1159.04 549.01 1159.04 402.48 975.64 549.03"/>
+    <g class="st0">
+      <g>
+        <g>
+          <circle class="st17" cx="581.55" cy="527.21" r="9.28"/>
+          <g>
+            <circle class="st14" cx="651.5" cy="203" r="9.28"/>
+            <circle class="st13" cx="581.55" cy="238.42" r="9.28"/>
+            <circle class="st9" cx="649.29" cy="527.21" r="9.28"/>
+          </g>
+        </g>
+        <circle class="st6" cx="896.82" cy="477.39" r="9.28"/>
+      </g>
+      <g>
+        <circle class="st10" cx="964.56" cy="477.39" r="9.28"/>
+        <g>
+          <circle class="st11" cx="1214.85" cy="203" r="9.28"/>
+          <circle class="st12" cx="1284.81" cy="238.42" r="9.28"/>
+          <circle class="st8" cx="1215.63" cy="527.21" r="9.28"/>
+          <circle class="st7" cx="1283.37" cy="527.21" r="9.28"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <path class="st16" d="M179.54,889.79v-226.06h46.9l48.59,99.2,22.27,57.7,22.61-57.7,48.59-99.2h46.56v226.06h-38.13v-106.28l4.72-74.57-25.98,64.78-39.14,77.94h-38.46l-39.14-77.94-26.66-64.78,5.4,74.57v106.28h-38.13Z"/>
+      <path class="st16" d="M450.81,776.42c0-65.12,44.88-116.07,111.34-116.07s111.34,50.95,111.34,116.07-45.21,116.41-111.34,116.41-111.34-50.95-111.34-116.41ZM633.68,776.42c0-46.56-23.96-79.97-71.19-79.97s-71.53,33.4-71.53,79.97,24.29,79.96,71.53,79.96,71.19-33.07,71.19-79.96Z"/>
+      <path class="st16" d="M709.25,889.79v-226.06h35.43l91.44,131.59,22.27,35.43-2.36-42.85v-124.17h38.13v226.06h-35.09l-93.8-133.61-20.58-32.05,2.7,41.16v124.5h-38.13Z"/>
+      <path class="st16" d="M979.18,889.79v-192.32h-69.17v-33.74h176.8v33.74h-69.51v192.32h-38.13Z"/>
+      <path class="st16" d="M1061.17,889.79l88.4-226.06h43.86l88.4,226.06h-41.84l-21.59-57.02h-95.49l-21.59,57.02h-40.15ZM1135.4,799.7h70.52l-22.94-61.07-12.15-40.83-12.15,40.83-23.28,61.07Z"/>
+      <path class="st16" d="M1287.9,839.51l26.99-27.33c12.15,33.07,46.22,45.89,73.89,45.89,22.61,0,40.83-8.1,40.83-28.68,0-21.93-18.22-28-47.57-34.41l-21.26-4.72c-32.05-6.75-66.13-21.26-66.13-64.11s36.78-65.46,79.29-65.46,74.57,17.21,90.76,48.25l-28.68,27.33c-12.48-28-36.78-40.15-64.44-40.15-21.59,0-37.12,10.12-37.12,27.33,0,19.91,15.52,26.99,40.15,33.07l25.31,6.07c36.1,8.77,68.49,22.94,68.49,66.13,0,40.83-34.42,64.44-80.3,64.44-43.19,0-82.67-15.52-100.21-53.65Z"/>
+      <path class="st16" d="M1502.82,889.79v-226.06h38.13v93.8h108.65v-93.8h38.13v226.06h-38.13v-98.52h-108.65v98.52h-38.13Z"/>
+    </g>
+  </g>
+</svg>

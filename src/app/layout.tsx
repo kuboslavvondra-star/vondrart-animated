@@ -101,9 +101,10 @@ export default function RootLayout({
   return (
     <html lang="cs">
       <head>
-        <link rel="stylesheet" href="/final-polish.css?v=20260904a" />
-        <link rel="stylesheet" href="/original-project-overlays.css?v=20260904a" />
-        <link rel="stylesheet" href="/original-project-overlays-local.css?v=20260904a" />
+        <link rel="stylesheet" href="/final-polish.css?v=20261224a" />
+        <link rel="stylesheet" href="/original-project-overlays.css?v=20261224a" />
+        <link rel="stylesheet" href="/sablona-projektu.css?v=20261224a" />
+        <link rel="stylesheet" href="/original-project-overlays-local.css?v=20261224a" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -117,7 +118,7 @@ export default function RootLayout({
         </div>
         <ScrollFX />
         {children}
-        <Script src="/site-interactions.js?v=20260623b" strategy="afterInteractive" />
+        <Script src="/site-interactions.js?v=20261224a" strategy="afterInteractive" />
       </body>
     </html>
   );

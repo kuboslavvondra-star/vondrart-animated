@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { projects, type Project } from "@/data/projects";
+import { MontashPanel, TarlievaPanel, TrdlitoPanel, VystavenoPanel } from "@/components/ProjectPanels";
 
 const deferredImageProps = {
   decoding: "async",
@@ -71,14 +72,41 @@ const projectThemes: Record<string, Theme> = {
     tileBg: "#fdf1d3",
     tileFg: "#181818"
   },
-  cotyploty: {
-    bg: "#004643",
-    fg: "#f0ede4",
-    muted: "rgba(240, 237, 228, 0.72)",
-    accent: "#f0ede4",
+  tarlieva: {
+    bg: "#4D124C",
+    fg: "#EBD6FF",
+    muted: "rgba(235, 214, 255, 0.72)",
+    accent: "#DBC2ED",
     panel: "rgba(255, 255, 255, 0.08)",
-    tileBg: "#004643",
-    tileFg: "#f0ede4"
+    tileBg: "#4D124C",
+    tileFg: "#EBD6FF"
+  },
+  trdlito: {
+    bg: "#5C2E0F",
+    fg: "#F7EFE0",
+    muted: "rgba(247, 239, 224, 0.72)",
+    accent: "#C9432E",
+    panel: "rgba(255, 255, 255, 0.08)",
+    tileBg: "#5C2E0F",
+    tileFg: "#F7EFE0"
+  },
+  vystaveno: {
+    bg: "#170A28",
+    fg: "#F4EEF7",
+    muted: "rgba(244, 238, 247, 0.72)",
+    accent: "#FF2E9A",
+    panel: "rgba(255, 255, 255, 0.08)",
+    tileBg: "#170A28",
+    tileFg: "#F4EEF7"
+  },
+  montash: {
+    bg: "#182129",
+    fg: "#F6F9FC",
+    muted: "rgba(246, 249, 252, 0.72)",
+    accent: "#01A5A9",
+    panel: "rgba(255, 255, 255, 0.08)",
+    tileBg: "#182129",
+    tileFg: "#F6F9FC"
   }
 };
 
@@ -126,7 +154,7 @@ export function Projects() {
       <div className="project-grid">
         {projects.map((project, index) => {
           const isFirstRow = index < 3;
-          const isLogoOnlyTile = project.id === "bonghemia" || project.id === "cotyploty";
+          const isLogoOnlyTile = project.id === "bonghemia";
 
           return (
             <a
@@ -192,7 +220,10 @@ function ProjectOverlay({ project }: { project: Project }) {
       {project.id === "dvorek" ? <DvorekDetail /> : null}
       {project.id === "houby-space" ? <HoubyDetail /> : null}
       {project.id === "cafe-olbracht" ? <OlbrachtDetail /> : null}
-      {project.id === "cotyploty" ? <CotyplotyDetail /> : null}
+      {project.id === "tarlieva" ? <TarlievaPanel /> : null}
+      {project.id === "trdlito" ? <TrdlitoPanel /> : null}
+      {project.id === "vystaveno" ? <VystavenoPanel /> : null}
+      {project.id === "montash" ? <MontashPanel /> : null}
     </div>
   );
 }
@@ -894,126 +925,6 @@ function OlbrachtDetail() {
   );
 }
 
-function CotyplotyDetail() {
-  return (
-    <div id="cotyploty-vondrart-overlay" className="is-open">
-      <CloseLink className="cp-close" />
-      <div aria-label="Co ty ploty projekt" aria-modal="true" className="cp-sheet" role="dialog">
-        <div className="cp-topline">
-          <div className="cp-brand-mini">Co ty ploty / brand identity</div>
-        </div>
-        <section className="cp-hero">
-          <div>
-            <div className="cp-kicker">01 — Brand Identity</div>
-            <h2 className="cp-title">
-              Co ty
-              <br />
-              <strong>ploty</strong>
-            </h2>
-            <p className="cp-claim">Jednoduchá vizuální identita pro rodinnou firmu zaměřenou na montáž plotů.</p>
-            <div className="cp-tags">
-              <span className="cp-tag">Brand Identity</span>
-              <span className="cp-tag">Logo System</span>
-              <span className="cp-tag">Color System</span>
-              <span className="cp-tag">Campaigns</span>
-            </div>
-          </div>
-          <div>
-            <div className="cp-hero-card">
-              <img width={836} height={458} alt="Co ty ploty logo" src="/images/co-ty-ploty-logo.png" {...deferredImageProps} />
-            </div>
-            <div className="cp-meta">
-              <div>
-                <span>Studio</span>
-                <strong>vondrart</strong>
-              </div>
-              <div>
-                <span>Rok</span>
-                <strong>2025</strong>
-              </div>
-              <div>
-                <span>Kategorie</span>
-                <strong>Rodinná firma</strong>
-              </div>
-              <div>
-                <span>Výstup</span>
-                <strong>Logo &amp; reklamy</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-        <hr className="cp-rule" />
-        <section className="cp-grid">
-          <div>
-            <div className="cp-num">02</div>
-            <h3 className="cp-heading">Zadání</h3>
-          </div>
-          <div className="cp-copy">
-            <p>Co ty ploty je rodinná firma, která potřebovala rychle a srozumitelně vstoupit do online prostoru.</p>
-            <p>Navrhli jsme jednoduchou identitu a připravili základ pro výkonnostní komunikaci na Meta a Google reklamách.</p>
-          </div>
-        </section>
-        <hr className="cp-rule" />
-        <section>
-          <div className="cp-num">03</div>
-          <h3 className="cp-heading">Logo &amp; barevný systém</h3>
-          <div className="cp-logo-showcase">
-            <div className="cp-logo-card cp-logo-card--mark">
-              <img width={836} height={458} alt="Co ty ploty symbol logo" src="/images/co-ty-ploty-symbol-logo.png" {...deferredImageProps} />
-            </div>
-            <div className="cp-logo-card cp-logo-card--horizontal">
-              <img width={1474} height={454} alt="Co ty ploty vodorovné logo" src="/images/co-ty-ploty-horizontal-logo.png" {...deferredImageProps} />
-            </div>
-          </div>
-          <div className="cp-palette-built">
-            <div className="cp-swatch" style={{ background: "#F0EDE4", color: "#004643" }}>
-              <small>Light Base</small>
-              <b>Soft concrete</b>
-              <span>
-                HEX #F0EDE4
-                <br />
-                CMYK 7 / 6 / 12 / 0
-              </span>
-            </div>
-            <div className="cp-swatch" style={{ background: "#004643", color: "#F0EDE4" }}>
-              <small>Primary</small>
-              <b>Fence green</b>
-              <span>
-                HEX #004643
-                <br />
-                CMYK 91 / 43 / 60 / 52
-              </span>
-            </div>
-          </div>
-          <div aria-label="Gradient z barev Co ty ploty" className="cp-gradient-strip" />
-        </section>
-        <hr className="cp-rule" />
-        <section>
-          <div className="cp-num">04</div>
-          <h3 className="cp-heading">Připravené pro reklamy</h3>
-          <div className="cp-ad-layout">
-            <div className="cp-ad-card">
-              <img width={1350} height={1350} alt="Ukázka reklamního banneru Co ty ploty" src="/images/co-ty-ploty-banner.webp" {...deferredImageProps} />
-            </div>
-            <div className="cp-ad-copy">
-              <h4>Rychle pochopitelné sdělení pro výkon.</h4>
-              <p>Pro Meta a Google reklamy jsme identitu navrhli tak, aby fungovala během pár vteřin: výrazný kontrast, jednoduché logo, jasná služba a přímý headline. Komunikace tak může stát hlavně na tom, co rodinná firma reálně nabízí — zaměření, montáž a plot na klíč bez zbytečných komplikací.</p>
-            </div>
-          </div>
-        </section>
-        <hr className="cp-rule" />
-        <section className="cp-closing">
-          <div>
-            <h3>Plot na klíč. Bez zbytečných komplikací.</h3>
-            <p>Výsledkem je přímočará identita pro službu, která má být jasná hned na první pohled.</p>
-          </div>
-          <img width={836} height={458} alt="Co ty ploty symbol" src="/images/co-ty-ploty-symbol.png" {...deferredImageProps} />
-        </section>
-      </div>
-    </div>
-  );
-}
-
 function BonghemiaDetail() {
   return (
     <main aria-label="Bonghemia project overlay" className="bng-overlay is-open" id="bonghemia-vondrart-overlay">
@@ -1028,7 +939,7 @@ function BonghemiaDetail() {
           <div>
             <p className="bng-kicker">Branding · Creative Direction</p>
             <div className="bng-hero-logo-wrap">
-              <img width={600} height={600} alt="Bonghemia logo" className="bng-hero-logo bng-hero-logo--pdf" src="/images/bonghemia-logo.png" {...deferredImageProps} />
+              <img width={600} height={600} alt="Bonghemia logo" className="bng-hero-logo bng-hero-logo--pdf" src="/images/bonghemia-logo-white.png" {...deferredImageProps} />
             </div>
             <p className="bng-lead">Dali jsme život a duši značce, která měla spojovat konopnou komunitu, bourat stereotypy a ukázat, že komunikace kolem konopí může být chytrá, vtipná, otevřená, ale na úrovni.</p>
             <div className="bng-tags">

@@ -33,6 +33,9 @@ export default function Home() {
           vondrart.studio s.r.o. · Lidická 700/19, Veveří, 602 00 Brno · IČO 29869650 ·
           Zapsáno v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl C, vložka 153257
         </small>
+        <small className="footer-legal footer-credit">
+          <a href="https://patrikz.dev/cs">Web: Patrik Zukal</a>
+        </small>
       </footer>
     </>
   );

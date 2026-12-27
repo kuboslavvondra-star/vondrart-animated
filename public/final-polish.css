@@ -39,7 +39,6 @@
   .detail-dvorek .detail-hero,
   .detail-houby-space .detail-hero,
   .detail-cafe-olbracht .detail-hero,
-  .detail-cotyploty .detail-hero,
   .detail-syndikat-legal .detail-hero {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) !important;
@@ -58,7 +57,6 @@
   .detail-dvorek .detail-copy,
   .detail-houby-space .detail-copy,
   .detail-cafe-olbracht .detail-copy,
-  .detail-cotyploty .detail-copy,
   .detail-syndikat-legal .detail-copy {
     width: 100% !important;
     max-width: 100% !important;
@@ -71,7 +69,6 @@
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
   .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-syndikat-legal .detail-copy h2 {
     width: 100% !important;
     max-width: 100% !important;
@@ -97,7 +94,6 @@
   .detail-dvorek .detail-hero-media,
   .detail-houby-space .detail-hero-media,
   .detail-cafe-olbracht .detail-hero-media,
-  .detail-cotyploty .detail-hero-media,
   .detail-syndikat-legal .detail-hero-media {
     justify-self: stretch !important;
     width: 100% !important;
@@ -188,7 +184,6 @@
   .detail-dvorek .detail-hero,
   .detail-houby-space .detail-hero,
   .detail-cafe-olbracht .detail-hero,
-  .detail-cotyploty .detail-hero,
   .detail-syndikat-legal .detail-hero,
   .detail-section,
   .detail-story,
@@ -203,7 +198,6 @@
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
   .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-syndikat-legal .detail-copy h2 {
     font-size: clamp(1.44rem, 7.2vw, 3.2rem) !important;
   }
@@ -243,7 +237,6 @@
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
   .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-syndikat-legal .detail-copy h2 {
     font-size: clamp(1.28rem, 6.2vw, 2.08rem) !important;
   }
@@ -394,7 +387,6 @@
   .detail-dvorek .detail-hero,
   .detail-houby-space .detail-hero,
   .detail-cafe-olbracht .detail-hero,
-  .detail-cotyploty .detail-hero,
   .detail-syndikat-legal .detail-hero {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) minmax(430px, 0.88fr) !important;
@@ -413,7 +405,6 @@
   .detail-dvorek .detail-copy,
   .detail-houby-space .detail-copy,
   .detail-cafe-olbracht .detail-copy,
-  .detail-cotyploty .detail-copy,
   .detail-syndikat-legal .detail-copy {
     grid-area: copy !important;
     align-self: center !important;
@@ -427,8 +418,7 @@
   .detail-dopamine-tour .detail-copy h2,
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
-  .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2 {
+  .detail-cafe-olbracht .detail-copy h2 {
     width: 100% !important;
     max-width: 760px !important;
     white-space: normal !important;
@@ -442,7 +432,6 @@
   }
 
   .detail-houby-space .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-dvorek .detail-copy h2 {
     font-size: clamp(4rem, 5.1vw, 6.55rem) !important;
   }
@@ -471,7 +460,6 @@
   .detail-dvorek .detail-hero-media,
   .detail-houby-space .detail-hero-media,
   .detail-cafe-olbracht .detail-hero-media,
-  .detail-cotyploty .detail-hero-media,
   .detail-syndikat-legal .detail-hero-media {
     grid-area: media !important;
     align-self: center !important;
@@ -496,8 +484,7 @@
 
   .detail-syndikat-legal .detail-hero-media,
   .detail-dvorek .detail-hero-media,
-  .detail-cafe-olbracht .detail-hero-media,
-  .detail-cotyploty .detail-hero-media {
+  .detail-cafe-olbracht .detail-hero-media {
     max-width: 760px !important;
     aspect-ratio: 1.58 !important;
   }
@@ -536,7 +523,6 @@
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
   .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-syndikat-legal .detail-copy h2 {
     white-space: normal !important;
     text-wrap: balance;
@@ -569,7 +555,6 @@
   .detail-dvorek .detail-hero,
   .detail-houby-space .detail-hero,
   .detail-cafe-olbracht .detail-hero,
-  .detail-cotyploty .detail-hero,
   .detail-syndikat-legal .detail-hero {
     grid-template-areas:
       "media"
@@ -602,7 +587,6 @@
   .detail-dvorek .detail-copy h2,
   .detail-houby-space .detail-copy h2,
   .detail-cafe-olbracht .detail-copy h2,
-  .detail-cotyploty .detail-copy h2,
   .detail-syndikat-legal .detail-copy h2 {
     white-space: normal !important;
     text-wrap: balance;
@@ -752,16 +736,12 @@
 }
 
 .project-bonghemia .project-card-image,
-.project-bonghemia:hover .project-card-image,
-.project-cotyploty .project-card-image,
-.project-cotyploty:hover .project-card-image {
+.project-bonghemia:hover .project-card-image {
   opacity: 0 !important;
 }
 
 .project-bonghemia .project-logo,
-.project-bonghemia:hover .project-logo,
-.project-cotyploty .project-logo,
-.project-cotyploty:hover .project-logo {
+.project-bonghemia:hover .project-logo {
   opacity: 0.88 !important;
 }
 
@@ -842,21 +822,17 @@
 }
 
 .project-bonghemia .project-card-image,
-.project-bonghemia:hover .project-card-image,
-.project-cotyploty .project-card-image,
-.project-cotyploty:hover .project-card-image {
+.project-bonghemia:hover .project-card-image {
   opacity: 0 !important;
 }
 
-.project-bonghemia .project-logo,
-.project-cotyploty .project-logo {
+.project-bonghemia .project-logo {
   opacity: 0.88 !important;
   filter: brightness(0) invert(1) !important;
   transition: filter 160ms ease !important;
 }
 
-.project-bonghemia:hover .project-logo,
-.project-cotyploty:hover .project-logo {
+.project-bonghemia:hover .project-logo {
   opacity: 0.88 !important;
   transform: none !important;
   filter: brightness(0) invert(1) blur(2px) saturate(0.96) !important;
